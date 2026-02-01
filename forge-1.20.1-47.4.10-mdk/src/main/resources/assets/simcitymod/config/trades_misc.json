@@ -1,0 +1,44 @@
+[
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:tnt",
+      "outputCount": 2
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:arrow",
+      "outputCount": 32
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:oak_log",
+      "outputCount": 12
+    },
+    {
+      "inputItem": "minecraft:golden_carrot",
+      "inputCount": 4,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:golden_carrot",
+      "outputCount": 3
+    },
+    {
+      "inputItem": "minecraft:golden_apple",
+      "inputCount": 1,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 3
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 3,
+      "outputItem": "minecraft:golden_apple",
+      "outputCount": 1
+    }
+  ]

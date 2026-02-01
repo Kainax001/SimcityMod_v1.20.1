@@ -1,0 +1,28 @@
+# enviroment build command
+.\gradlew genEclipseRuns
+
+# runClient command
+.\gradlew runClient
+
+# runServer command
+.\gradlew runServer
+
+#build command
+.\gradlew build
+
+# 1. 이전 빌드 기록 삭제
+.\gradlew clean
+
+# 2.
+.\gradlew genEclipseRuns
+
+
+
+# 1. 기존 빌드 데이터 삭제
+.\gradlew clean
+
+# 2. 변경된 parchment 매핑 데이터 다운로드 및 적용
+.\gradlew --refresh-dependencies
+
+# 3. 새로운 매핑을 기준으로 다시 빌드
+.\gradlew build

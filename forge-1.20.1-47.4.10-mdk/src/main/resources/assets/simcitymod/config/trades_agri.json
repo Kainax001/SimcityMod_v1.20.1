@@ -1,0 +1,44 @@
+[
+    {
+      "inputItem": "minecraft:wheat",
+      "inputCount": 24,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:potato",
+      "inputCount": 32,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:carrot",
+      "inputCount": 32,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:bread",
+      "inputCount": 12,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:baked_potato",
+      "inputCount": 12,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:bread",
+      "outputCount": 10
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:baked_potato",
+      "outputCount": 10
+    }
+]

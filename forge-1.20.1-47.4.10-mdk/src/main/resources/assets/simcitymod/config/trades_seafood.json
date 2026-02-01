@@ -1,0 +1,26 @@
+[
+    {
+      "inputItem": "minecraft:salmon",
+      "inputCount": 10,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:cod",
+      "inputCount": 14,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:cooked_salmon",
+      "outputCount": 8
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:cooked_cod",
+      "outputCount": 12
+    }
+  ]

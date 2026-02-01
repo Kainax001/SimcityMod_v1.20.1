@@ -1,0 +1,50 @@
+[
+    {
+      "inputItem": "minecraft:beef",
+      "inputCount": 32,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:porkchop",
+      "inputCount": 32,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:mutton",
+      "inputCount": 40,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:chicken",
+      "inputCount": 48,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:cooked_beef",
+      "outputCount": 6
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:cooked_porkchop",
+      "outputCount": 6
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:cooked_mutton",
+      "outputCount": 8
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:cooked_chicken",
+      "outputCount": 10
+    }
+]

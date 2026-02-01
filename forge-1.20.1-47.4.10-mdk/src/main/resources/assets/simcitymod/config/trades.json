@@ -1,0 +1,26 @@
+[
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "simcitymod:return_scroll",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 4,
+      "outputItem": "simcitymod:inventory_save_scroll",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:obsidian",
+      "inputCount": 8,
+      "outputItem": "simcitymod:nether_permit",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:ender_eye",
+      "inputCount": 3,
+      "outputItem": "simcitymod:end_permit",
+      "outputCount": 1
+    }
+  ]

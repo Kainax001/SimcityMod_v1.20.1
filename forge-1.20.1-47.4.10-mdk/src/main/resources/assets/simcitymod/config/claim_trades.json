@@ -1,0 +1,20 @@
+[
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 32,
+      "outputItem": "simcitymod:chunk_claimer",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 16,
+      "outputItem": "simcitymod:chunk_unclaimer",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 64,
+      "outputItem": "simcitymod:chunk_limit_increase_item",
+      "outputCount": 1
+    }
+  ]

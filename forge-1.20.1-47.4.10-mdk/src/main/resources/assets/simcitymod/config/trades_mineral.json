@@ -1,0 +1,74 @@
+[
+    {
+      "inputItem": "minecraft:iron_ingot",
+      "inputCount": 4,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:iron_ingot",
+      "outputCount": 3
+    },
+    {
+      "inputItem": "minecraft:gold_ingot",
+      "inputCount": 3,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:gold_ingot",
+      "outputCount": 2
+    },
+    {
+      "inputItem": "minecraft:coal",
+      "inputCount": 6,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:coal",
+      "outputCount": 4
+    },
+    {
+      "inputItem": "minecraft:lapis_lazuli",
+      "inputCount": 10,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:lapis_lazuli",
+      "outputCount": 8
+    },
+    {
+      "inputItem": "minecraft:redstone",
+      "inputCount": 16,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:redstone",
+      "outputCount": 12
+    },
+    {
+      "inputItem": "minecraft:copper_ingot",
+      "inputCount": 32,
+      "outputItem": "minecraft:emerald",
+      "outputCount": 1
+    },
+    {
+      "inputItem": "minecraft:emerald",
+      "inputCount": 1,
+      "outputItem": "minecraft:copper_ingot",
+      "outputCount": 28
+    }
+]
