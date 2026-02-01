@@ -1,8 +1,3 @@
-# docker command
-
-# exited container delete
-docker container prune
-
 # [Project Name: SimCityMod]
 
 > **Advanced Server Management & Dynamic Economy System**
@@ -23,7 +18,7 @@ docker container prune
 * **IDE:** VS Code
 * **VCS:** Git / GitHub
 
-## ⚙️ Key Technical Features (핵심 구현 기술)
+## ⚙️ Key Technical Features 
 
 ### 1. Robust Data Persistence (JSON-based Flat File DB)
 엔진 내부 데이터 구조에 의존하지 않고 독립적인 데이터 관리 시스템을 구축했습니다.
